@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STEM Tutor is an AI science tutor built for curious minds. Explore 20 topics across physics, chemistry, biology, and earth and space science.">
+  <meta name="theme-color" content="#f5f7f2">
+  <title>STEM Tutor | STEM Answers for Curious Minds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#ask" class="navbar-brand">stem tutor<span class="brand-dot">.</span></a>
+
+      <div class="navbar-links">
+        <a href="#ask" class="nav-link">Ask</a>
+        <a href="#topics" class="nav-link">Topics</a>
+        <a href="#about" class="nav-link">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Ask Section -->
+    <section id="ask" class="ask-section">
+      <div class="ask-container">
+
+        <div class="hero-content">
+          <span class="section-eyebrow">YOUR PERSONAL AI SCIENCE TUTOR</span>
+
+          <h1 class="hero-heading">stem answers for <span class="heading-accent">curious minds</span></h1>
+
+          <p class="hero-description">
+            Explore science one question at a time with a focused AI tutor built to make complex ideas easier to understand.
+          </p>
+        </div>
+
+        <div class="ask-panel">
+          <div class="ask-panel-header">
+            <div class="ask-panel-heading">
+              <span class="panel-label">AI TUTOR</span>
+              <h2 class="panel-title">Ask a question</h2>
+            </div>
+            <span class="model-badge">v8 MODEL</span>
+          </div>
+
+          <div class="ask-panel-body">
+            <div class="status-container" role="status" aria-live="polite">
+              <span class="status-indicator" aria-hidden="true"></span>
+              <p id="status">Loading the AI...</p>
+            </div>
+
+            <label for="question" class="question-label">
+              What would you like to understand?
+            </label>
+
+            <div class="question-input-group">
+              <input
+                type="text"
+                id="question"
+                class="question-input"
+                placeholder="Ask a science question"
+                autocomplete="off"
+                aria-describedby="question-hint"
+              >
+              <button id="ask-button" class="ask-button" type="button">
+                Ask
+              </button>
+            </div>
+
+            <p id="question-hint" class="input-hint">
+              Ask about physics, chemistry, biology, or earth and space.
+            </p>
+
+            <div class="answer-container">
+              <div class="answer-header">
+                <span class="answer-label">TUTOR RESPONSE</span>
+              </div>
+              <div
+                id="answer"
+                class="answer-box"
+                role="region"
+                aria-label="AI tutor answer"
+                aria-live="polite"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="hero-footnote">
+          Powered by a compact language model running inside your browser.
+        </p>
+      </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics" class="topics-section">
+      <div class="section-container">
+
+        <div class="section-intro">
+          <span class="section-eyebrow">EXPLORE THE CURRICULUM</span>
+          <h2 class="section-heading">Trained on 20 science topics</h2>
+          <p class="section-description">
+            Explore foundational scientific concepts across four disciplines. Select a question to begin learning.
+          </p>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number">20</span>
+            <span class="stat-label">topics</span>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-number">4</span>
+            <span class="stat-label">sciences</span>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-number">533,000</span>
+            <span class="stat-label">practice conversations</span>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-number">25 million</span>
+            <span class="stat-label">parameters</span>
+          </div>
+        </div>
+
+        <!-- Physics -->
+        <div class="science-group physics-group">
+          <div class="science-group-header">
+            <span class="science-index">01 / 04</span>
+            <h3 class="science-heading">Physics</h3>
+            <p class="science-description">
+              Understand the forces, energy, and physical principles that shape our world.
+            </p>
+          </div>
+
+          <div class="topic-grid">
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Newton's Laws &amp; Inertia</h4>
+              <p class="topic-example">Try: what is inertia</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Friction &amp; Air Resistance</h4>
+              <p class="topic-example">Try: what is friction</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Gravity</h4>
+              <p class="topic-example">Try: why do things fall</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Magnetism</h4>
+              <p class="topic-example">Try: how does a compass work</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Electricity &amp; Circuits</h4>
+              <p class="topic-example">Try: what is a series circuit</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Light &amp; Optics</h4>
+              <p class="topic-example">Try: how do mirrors work</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Sound &amp; Waves</h4>
+              <p class="topic-example">Try: what is an echo</p>
+            </article>
+
+            <article class="topic-card physics-card">
+              <h4 class="topic-name">Heat &amp; Temperature</h4>
+              <p class="topic-example">Try: why do metal spoons get hot</p>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Chemistry -->
+        <div class="science-group chemistry-group">
+          <div class="science-group-header">
+            <span class="science-index">02 / 04</span>
+            <h3 class="science-heading">Chemistry</h3>
+            <p class="science-description">
+              Discover the structure of matter and the reactions that transform it.
+            </p>
+          </div>
+
+          <div class="topic-grid">
+
+            <article class="topic-card chemistry-card">
+              <h4 class="topic-name">States of Matter</h4>
+              <p class="topic-example">Try: what is melting</p>
+            </article>
+
+            <article class="topic-card chemistry-card">
+              <h4 class="topic-name">Atoms &amp; the Periodic Table</h4>
+              <p class="topic-example">Try: what is the periodic table</p>
+            </article>
+
+            <article class="topic-card chemistry-card">
+              <h4 class="topic-name">Chemical Reactions</h4>
+              <p class="topic-example">Try: what is combustion</p>
+            </article>
+
+            <article class="topic-card chemistry-card">
+              <h4 class="topic-name">Acids &amp; Bases</h4>
+              <p class="topic-example">Try: what happens when you mix vinegar and baking soda</p>
+            </article>
+
+            <article class="topic-card chemistry-card">
+              <h4 class="topic-name">Mixtures &amp; Separation</h4>
+              <p class="topic-example">Try: what is distillation</p>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Biology -->
+        <div class="science-group biology-group">
+          <div class="science-group-header">
+            <span class="science-index">03 / 04</span>
+            <h3 class="science-heading">Biology</h3>
+            <p class="science-description">
+              Explore living systems, from individual cells to interconnected ecosystems.
+            </p>
+          </div>
+
+          <div class="topic-grid">
+
+            <article class="topic-card biology-card">
+              <h4 class="topic-name">Cells &amp; Microscopes</h4>
+              <p class="topic-example">Try: what does the nucleus do</p>
+            </article>
+
+            <article class="topic-card biology-card">
+              <h4 class="topic-name">Human Body Systems</h4>
+              <p class="topic-example">Try: what does the heart do</p>
+            </article>
+
+            <article class="topic-card biology-card">
+              <h4 class="topic-name">Plants &amp; Photosynthesis</h4>
+              <p class="topic-example">Try: what is photosynthesis</p>
+            </article>
+
+            <article class="topic-card biology-card">
+              <h4 class="topic-name">Genetics &amp; Inheritance</h4>
+              <p class="topic-example">Try: what are genes</p>
+            </article>
+
+            <article class="topic-card biology-card">
+              <h4 class="topic-name">Ecosystems &amp; Food Chains</h4>
+              <p class="topic-example">Try: what is a habitat</p>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Earth & Space -->
+        <div class="science-group earth-space-group">
+          <div class="science-group-header">
+            <span class="science-index">04 / 04</span>
+            <h3 class="science-heading">Earth &amp; Space</h3>
+            <p class="science-description">
+              Learn about the natural processes of our planet and the objects beyond it.
+            </p>
+          </div>
+
+          <div class="topic-grid">
+
+            <article class="topic-card earth-space-card">
+              <h4 class="topic-name">Rocks &amp; the Water Cycle</h4>
+              <p class="topic-example">Try: what is the water cycle</p>
+            </article>
+
+            <article class="topic-card earth-space-card">
+              <h4 class="topic-name">The Solar System</h4>
+              <p class="topic-example">Try: what is the moon</p>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+
+        <div class="section-intro">
+          <span class="section-eyebrow">BEHIND THE TECHNOLOGY</span>
+          <h2 class="section-heading">How it works</h2>
+          <p class="section-description">
+            A simple learning experience built around curiosity, accessible technology, and clear explanations.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+
+          <div class="step-card">
+            <span class="step-number">01</span>
+            <h3 class="step-title">You ask a question</h3>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">02</span>
+            <h3 class="step-title">v8 thinks inside your browser</h3>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">03</span>
+            <h3 class="step-title">The answer appears word by word</h3>
+          </div>
+
+        </div>
+
+        <div class="model-disclaimer">
+          <p>v8 is a small model trained from scratch in class, so it can make mistakes. Check important facts.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p class="footer-credit">Designed and built by <span class="author-name">steven</span></p>
+      <p class="footer-model">Powered by v8, a 25-million-parameter language model</p>
+    </div>
+  </footer>
+
+  <script src="https://kkmayank1983.github.io/ai-tutor-v8/v8.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
