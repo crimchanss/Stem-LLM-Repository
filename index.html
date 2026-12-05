@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STEM Tutor — The Void</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="filter-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><filter id="posterise" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="discrete" tableValues="0 .035 .09 .18 .32 .55 .8 1"/><feFuncG type="discrete" tableValues="0 .035 .09 .18 .32 .55 .8 1"/><feFuncB type="discrete" tableValues="0 .035 .09 .18 .32 .55 .8 1"/></feComponentTransfer></filter></defs></svg>
+<div class="environment" aria-hidden="true"><div class="world"><div class="halo"></div><div class="monolith m1"></div><div class="monolith m2"></div><div class="monolith m3"></div><div class="monolith m4"></div><div class="horizon"></div><div class="floor"></div></div><div class="dither"></div><div class="vignette"></div></div>
+<header><a class="brand" href="#ask">STEM<span> / </span>TUTOR</a><nav aria-label="Main navigation"><a href="#ask">Ask</a><a href="#topics">Topics</a><a href="#about">About</a></nav><label class="effect"><input id="effect-toggle" type="checkbox" checked> FX</label></header>
+<main>
+<section id="ask" class="ask-section"><div class="eyebrow">LOCATION UNKNOWN <span> / </span> SIGNAL ACTIVE</div><h1>Curiosity<br>in the <em>void.</em></h1><p class="intro">STEM answers for curious minds.</p>
+<div class="terminal"><div class="terminal-head"><span>01 / QUERY INTERFACE</span><span id="status" role="status">Initialising AI…</span></div><label class="sr-only" for="question">Your science question</label><div class="query"><input id="question" type="text" placeholder="Ask a question about science…" autocomplete="off"><button id="ask-button" type="button" disabled>Ask <span aria-hidden="true">↗</span></button></div><div class="answer-box"><div class="eyebrow">RESPONSE / 01</div><div id="answer" aria-live="polite"></div></div></div>
+</section>
+<section id="topics" class="topics-section"><div class="eyebrow">02 / KNOWLEDGE ARCHIVE</div><h2>Explore the unknown.</h2><div class="topics-grid">
+<article class="topic-card"><span class="index">01 / MODULE</span><h3>Physics</h3><ul><li>Motion & forces</li><li>Energy</li><li>Electricity</li><li>Waves & light</li><li>Gravity</li></ul></article>
+<article class="topic-card"><span class="index">02 / MODULE</span><h3>Chemistry</h3><ul><li>Atoms</li><li>Periodic table</li><li>Chemical reactions</li><li>Acids & bases</li><li>States of matter</li></ul></article>
+<article class="topic-card"><span class="index">03 / MODULE</span><h3>Biology</h3><ul><li>Cells</li><li>Genetics</li><li>Evolution</li><li>Human body</li><li>Ecosystems</li></ul></article>
+<article class="topic-card"><span class="index">04 / MODULE</span><h3>Earth & Space</h3><ul><li>Solar system</li><li>Stars</li><li>Geology</li><li>Weather & climate</li><li>The universe</li></ul></article>
+</div></section>
+<section id="about" class="about-section"><div class="eyebrow">03 / SYSTEM INFORMATION</div><h2>Knowledge without boundaries.</h2><p>A personal science tutor for exploring physics, chemistry, biology and Earth & space. Powered by the browser-based v8 AI model.</p><p>AI-generated answers may contain errors. Verify important information.</p></section>
+</main><footer><span>STEM TUTOR / VOID EDITION</span><span>Created by Steven</span></footer>
+<script>document.getElementById('effect-toggle').addEventListener('change',function(){document.body.classList.toggle('smooth',!this.checked);});</script>
+<script src="https://kkmayank1983.github.io/ai-tutor-v8/v8.js"></script><script src="script.js"></script>
+</body></html>
